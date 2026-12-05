@@ -1,0 +1,56 @@
+---
+last_updated: '2026-12-02'
+date_designated: '2026-12-02'
+unique_id: RUS3824
+names:
+  names:
+  - name6: LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS
+    name_type: Primary Name
+  - name6: ICS Holding
+    name_type: Primary Name Variation
+  - name6: 'Limited Liability Company "IKS Holding" '
+    name_type: Primary Name Variation
+  - name6: 'Limited Liability Company "IX Holding" '
+    name_type: Primary Name Variation
+  - name6: 'X Holding '
+    name_type: Primary Name Variation
+non_latin_names:
+  names:
+  - name_non_latin_script: 'Общество С Ограниченной Ответственностью Холдинг Интеллектуальные
+      Компьютерные Системы '
+regime_name: The Russia (Sanctions) (EU Exit) Regulations 2019
+individual_entity_ship: Entity
+designation_source: UK
+sanctions_imposed: Asset freeze|Trust Services Sanctions|Director Disqualification
+  Sanction
+sanctions_imposed_indicators:
+  asset_freeze: true
+  trust_services_sanctions: true
+  arms_embargo: false
+  targeted_arms_embargo: false
+  technical_assistance_related_to_aircraft: false
+  travel_ban: false
+  prohibition_of_port_entry: false
+  chartering_of_ships: false
+  crew_servicing_of_ships_and_aircraft: false
+  prevention_of_chartering_of_ships_and_aircraft: false
+  prevention_of_business_arrangements: false
+  closure_of_representative_offices: false
+  director_disqualification_sanction: true
+  deflag: false
+uk_statement_of_reasons: |2
+
+  The Secretary of State considers that there are reasonable grounds to suspect LLC Holding Intelligent Computer Systems is an “
+  involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because it is or has been involved in obtaining a benefit from or supporting the Government of Russia by carrying on business in a sector of strategic significance to the Government of Russia, namely the Russian information, communications and digital technologies sector.
+addresses:
+  addresses:
+  - address_line1: Alkon Business Center
+    address_line2: Leningradsky Prospekt, 34A
+    address_line6: Moscow
+    address_country: Russia
+entity_details:
+  entity:
+    business_registration_numbers:
+    - INN - 9701124836
+    types_of_entity:
+    - LLC

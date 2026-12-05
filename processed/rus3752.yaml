@@ -1,5 +1,5 @@
 ---
-last_updated: '2026-10-02'
+last_updated: '2026-12-01'
 date_designated: '2026-10-02'
 unique_id: RUS3752
 names:
@@ -55,9 +55,7 @@ ship_details:
     imo_numbers:
     - IMO7808401
     current_owner_operators:
-    - Alasonya Denizcilik Tic Ltd
-    current_believed_flags:
-    - Turkey
+    - Masha Shipping Co Ltd
     tonnages:
     - '2300'
     years_built:
