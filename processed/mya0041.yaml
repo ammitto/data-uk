@@ -56,7 +56,7 @@ email_addresses:
 entity_details:
   entity:
     business_registration_numbers:
-    - 2005/1996-1997
     - '100720744'
+    - 2005/1996-1997
     types_of_entity:
     - Company

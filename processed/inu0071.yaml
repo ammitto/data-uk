@@ -62,9 +62,6 @@ addresses:
     address_line3: Vallie Asr Square
     address_line6: Tehran
     address_country: Iran
-  - address_line1: P.O. Box81465 935
-    address_line6: Esfahan
-    address_country: Iran
   - address_line1: P.O. Box 8140
     address_line2: No. 107 Sepahbod Gharany Ave.
     address_line6: Tehran
@@ -72,6 +69,9 @@ addresses:
   - address_line1: P.O. Box 83145 311
     address_line2: 28 km Esfahan Tehran Freeway
     address_line3: Shain Shahr
+    address_line6: Esfahan
+    address_country: Iran
+  - address_line1: P.O. Box81465 935
     address_line6: Esfahan
     address_country: Iran
   - address_line1: Shahih Shar Industrial Zone
@@ -89,9 +89,9 @@ phone_numbers:
 - '98218828355'
 - 98(311)2220101
 - "(312)5224910 20"
-- "(9831)229737"
 - 0312 5227368
 - 98(311)2222028
+- "(9831)229737"
 - "(9831)229738"
 email_addresses:
 - info@hesaco.com

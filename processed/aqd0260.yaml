@@ -1,5 +1,5 @@
 ---
-last_updated: '2022-01-25'
+last_updated: '2026-12-11'
 date_designated: '2013-10-21'
 unique_id: AQD0260
 ofsi_group_id: '12884'
@@ -114,10 +114,11 @@ other_information: 'Trained in Afghanistan in the late 1980s with Al-Qaida (QDe.
   and the leadership of AQAP and the Organization of Al-Qaida in the Islamic Maghreb
   (AQIM) (QDe.014). Arrested and imprisoned multiple times by Egyptian authorities
   since ca. 2000. Released in 2011 but re-arrested by Egyptian authorities in Nov.
-  2012. Imprisoned in Egypt pending trial as of Sep. 2013. Wife’s name is Samah ‘Ali
-  Al-Dahabani (Yemeni national). Review pursuant to Security Council resolution 2253
-  (2015) was concluded on 21 Feb. 2019. INTERPOL-UN Security Council Special Notice
-  web link: https://www.interpol.int/en/notice/search/un/5719795'
+  2012. He was convicted and sentenced to life imprisonment and as of August 2026
+  he was serving his prison sentence in Egypt. Wife’s name is Samah ‘Ali Al-Dahabani
+  (Yemeni national). Review pursuant to Security Council resolution 2253 (2015) was
+  concluded on 21 Feb. 2019. INTERPOL-UN Security Council Special Notice web link:
+  https://www.interpol.int/en/notice/search/un/5719795'
 uk_statement_of_reasons: "\n"
 addresses:
   addresses:
@@ -125,8 +126,8 @@ addresses:
 individual_details:
   individual:
     dobs:
-    - '1964-01-01'
     - '1964-02-01'
+    - '1964-01-01'
     nationalities:
     - Egypt
     birth_details:
@@ -135,11 +136,11 @@ individual_details:
         country_of_birth: Egypt
     passport_details:
       passports:
-      - number: '6487'
-        additional_information: Egypt number, issued on 30 Jan. 1986 issued under
-          name Muhammad Jamal Abdu
       - number: '388181'
         additional_information: Yemen number issued under name Muhammad Jamal Abd-Al
           Rahim Al-Kashif
       - additional_information: Egypt issued in 1993, under name Muhammad Jamal Abd-Al
           Rahim Ahmad Al-Kashif
+      - number: '6487'
+        additional_information: Egypt number, issued on 30 Jan. 1986 issued under
+          name Muhammad Jamal Abdu

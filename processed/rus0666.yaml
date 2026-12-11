@@ -52,11 +52,11 @@ individual_details:
     dobs:
     - '1961-10-24'
     nationalities:
-    - Russia
     - Israel
+    - Russia
     positions:
-    - Co-founder and Member of Board of Directors, LetterOne Group
     - Member of Supervisory Board, DEA Deutsche Erdoel AG
+    - Co-founder and Member of Board of Directors, LetterOne Group
     genders:
     - Male
     birth_details:

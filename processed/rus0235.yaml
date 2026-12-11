@@ -69,8 +69,8 @@ individual_details:
     dobs:
     - '1952-11-09'
     nationalities:
-    - Armenia
     - Russia
+    - Armenia
     - Finland
     positions:
     - Shareholder in Bank Russia

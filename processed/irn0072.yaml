@@ -37,12 +37,12 @@ uk_statement_of_reasons: |2-
 individual_details:
   individual:
     dobs:
-    - dd/mm/1959
     - dd/mm/1960
+    - dd/mm/1959
     positions:
+    - Deputy Chief of the Perseverance Front
     - Advisor to Former President Mahmoud Ahmadinejad and current member of the Expediency
       Council and Secretary General of the Perseverance Front
-    - Deputy Chief of the Perseverance Front
     genders:
     - Male
     birth_details:
