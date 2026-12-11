@@ -53,8 +53,8 @@ addresses:
 individual_details:
   individual:
     dobs:
-    - '1973-02-25'
     - '1973-02-24'
+    - '1973-02-25'
     nationalities:
     - The Gambia
     positions:

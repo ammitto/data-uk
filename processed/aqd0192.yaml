@@ -1,5 +1,5 @@
 ---
-last_updated: '2026-11-23'
+last_updated: '2026-12-11'
 date_designated: '2005-09-29'
 unique_id: AQD0192
 ofsi_group_id: '8720'
@@ -116,5 +116,5 @@ individual_details:
     - Egypt
     birth_details:
       locations:
-      - town_of_birth: Qaylubiyah
+      - town_of_birth: Qaylubiyah, Governorate
         country_of_birth: Egypt

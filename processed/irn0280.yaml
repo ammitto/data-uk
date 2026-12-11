@@ -49,9 +49,9 @@ individual_details:
     dobs:
     - '1996-08-28'
     nationalities:
+    - St Kitts and Nevis
     - United Kingdom
     - Iran
-    - St Kitts and Nevis
     genders:
     - Male
     birth_details:

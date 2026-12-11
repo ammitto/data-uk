@@ -54,8 +54,8 @@ addresses:
     address_country: Russia
 phone_numbers:
 - "+7 (843) 567-26-53"
-- "+8 (800) 700-43-21"
 - "+7 (843) 567-26-92"
+- "+8 (800) 700-43-21"
 - "+7 (843) 567-26-72"
 email_addresses:
 - bank@aversbank.ru

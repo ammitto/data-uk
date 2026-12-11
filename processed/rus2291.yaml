@@ -51,12 +51,12 @@ addresses:
     address_country: Russia
 phone_numbers:
 - "+74991967100"
-- "+79160353451"
 - "+79104626802"
+- "+79160353451"
 email_addresses:
 - nikolay.tupikin@gmail.com
-- natupikin@mail.ru
 - kurnikoff@yandex.ru
+- natupikin@mail.ru
 individual_details:
   individual:
     dobs:

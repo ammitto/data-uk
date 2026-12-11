@@ -48,6 +48,12 @@ addresses:
     address_line2: Saradr e Jangal
     address_line6: Tehran
     address_country: Iran
+  - address_line1: No.239
+    address_line2: Africa Ave.
+    address_line3: Apartment No.12
+    address_line4: First Floor
+    address_line6: Tehran
+    address_country: Iran
   - address_line1: Khalij e Fars Boulevard
     address_line2: Kilometre 10 of Atomic Energy Road
     address_line3: Rowshan Shahr
@@ -56,12 +62,6 @@ addresses:
     address_country: Iran
   - address_line1: Km. 55th of Tehran-Qazvin Rd.
     address_line6: Karaj
-    address_country: Iran
-  - address_line1: No.239
-    address_line2: Africa Ave.
-    address_line3: Apartment No.12
-    address_line4: First Floor
-    address_line6: Tehran
     address_country: Iran
   - address_line1: No.66
     address_line2: Sarhang Sakhaei St.

@@ -53,9 +53,6 @@ uk_statement_of_reasons: "\nOwned or controlled by MODAFL as a subsidiary of Ira
   Aviation Industries Organisation (IAIO). \n"
 addresses:
   addresses:
-  - address_line1: P.O. Box81465 935
-    address_line6: Esfahan
-    address_country: Iran
   - address_line1: No. 27 Shahamat Ave.
     address_line2: Vallie asr Square.
     address_line6: Tehran (HESA Tehran Office)
@@ -74,12 +71,14 @@ addresses:
     address_line3: Shain Shahr
     address_line6: Esfahan
     address_country: Iran
+  - address_line1: P.O. Box81465 935
+    address_line6: Esfahan
+    address_country: Iran
   - address_line1: Shahih Shar Industrial Zone
     address_line6: Isfahan
     address_country: Iran
 phone_numbers:
 - "(98329)324903 (Fax)"
-- "(9831)229737"
 - 031252273 (Fax)
 - 98(21)8806478
 - 98(21)8892488
@@ -92,6 +91,7 @@ phone_numbers:
 - "(312)5224910 20"
 - 0312 5227368
 - 98(311)2222028
+- "(9831)229737"
 - "(9831)229738"
 email_addresses:
 - info@hesaco.com

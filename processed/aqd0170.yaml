@@ -1,5 +1,5 @@
 ---
-last_updated: '2021-12-18'
+last_updated: '2026-12-11'
 date_designated: '2005-12-06'
 unique_id: AQD0170
 ofsi_group_id: '8781'
@@ -55,10 +55,10 @@ other_information: 'Mother’s name: Farida Hussein Khadir. Released from custod
 uk_statement_of_reasons: "\n"
 addresses:
   addresses:
-  - address_line1: Arbil
-    address_line2: Qushtuba
-    address_line3: house no. SH 11
+  - address_line3: house no. SH 11
     address_line4: alley 5380
+    address_line5: Qushtupa
+    address_line6: Erbil Governorate
     address_country: Iraq
 individual_details:
   individual:

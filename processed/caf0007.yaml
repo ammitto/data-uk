@@ -56,11 +56,11 @@ addresses:
   addresses:
   - address_line6: Birao
     address_country: Central African Republic
+  - address_line6: Bria
+    address_country: Central African Republic
   - address_line5: Tullus
     address_line6: Southern Darfur
     address_country: Sudan
-  - address_line6: Bria
-    address_country: Central African Republic
 phone_numbers:
 - "+236 75507560"
 individual_details:
