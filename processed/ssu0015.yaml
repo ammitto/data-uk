@@ -1,0 +1,57 @@
+---
+last_updated: '2026-12-15'
+date_designated: '2026-12-15'
+unique_id: SSU0015
+names:
+  names:
+  - name1: Paul
+    name2: Nang
+    name6: MAJOK
+    name_type: Primary Name
+  - name1: General
+    name2: Paul
+    name3: Nang
+    name6: MAJOK
+    name_type: Primary Name Variation
+  - name1: Paul
+    name2: Nang
+    name6: MAJOK
+    name_type: Primary Name Variation
+  - name1: Paul
+    name6: NANG
+    name_type: Primary Name Variation
+regime_name: The South Sudan (Sanctions) (EU Exit) Regulations 2019
+individual_entity_ship: Individual
+designation_source: UK
+sanctions_imposed: Asset freeze|Travel Ban|Director Disqualification Sanction
+sanctions_imposed_indicators:
+  asset_freeze: true
+  trust_services_sanctions: false
+  arms_embargo: false
+  targeted_arms_embargo: false
+  technical_assistance_related_to_aircraft: false
+  travel_ban: true
+  prohibition_of_port_entry: false
+  chartering_of_ships: false
+  crew_servicing_of_ships_and_aircraft: false
+  prevention_of_chartering_of_ships_and_aircraft: false
+  prevention_of_business_arrangements: false
+  closure_of_representative_offices: false
+  director_disqualification_sanction: true
+  deflag: false
+uk_statement_of_reasons: |2
+
+  The Secretary of State considers that there are reasonable grounds to suspect that Paul Nang MAJOK is an involved person under the South Sudan (Sanctions) (EU Exit) Regulations 2019 because he has, in his former position as Chief of South Sudan People’s Defence Forces (“SSPDF”), been responsible for the commission of violations of international humanitarian law in South Sudan and breaches of the Revitalized Agreement on the Resolution of the Conflict in the Republic of South Sudan (R-ARCSS). Under Majok’s leadership, the SSPDF caused forced displacement of civilians, increased hostilities with opposition forces and has been responsible for aerial bombardments of civilians.
+titles:
+- Doctor
+- General
+individual_details:
+  individual:
+    nationalities:
+    - South Sudan
+    positions:
+    - Former Chief of South Sudan People's Defence Forces
+    - Under-Secretary General to the Minister of Defence
+    - General of SSPDF
+    genders:
+    - Male
