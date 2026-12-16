@@ -51,16 +51,16 @@ phone_numbers:
 email_addresses:
 - broker@forabank.ru
 websites:
+- http://vk.com/forabank
+- https://forabank.ru
 - https://www.forabank.ru
 - www.forabank.ru
-- https://forabank.ru
-- http://vk.com/forabank
 entity_details:
   entity:
     business_registration_numbers:
-    - 'INN: 7704113772'
-    - 'OGRN: 1027739553764'
     - 'BIK (RU): 044525341'
     - Russia Licence No. – 1885
+    - 'INN: 7704113772'
+    - 'OGRN: 1027739553764'
     types_of_entity:
     - JOINT-STOCK COMPANY

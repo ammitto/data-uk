@@ -51,10 +51,10 @@ individual_details:
     dobs:
     - dd/mm/1979
     nationalities:
-    - Syria
     - Lebanon
+    - Syria
     positions:
-    - Syrian businessman
     - Vice-President of Aman Holding (A.k.a. Aman Group)
+    - Syrian businessman
     genders:
     - Male

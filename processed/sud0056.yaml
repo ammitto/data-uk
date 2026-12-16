@@ -42,16 +42,16 @@ addresses:
 individual_details:
   individual:
     nationalities:
-    - Ukraine
-    - Ukraine
-    - Ukraine
     - Sudan
+    - Ukraine
+    - Ukraine
+    - Ukraine
     - Ukraine
     genders:
     - Male
     passport_details:
       passports:
+      - number: FB793884
       - number: " FM684476"
       - number: " PU669310"
       - number: PU683987
-      - number: FB793884

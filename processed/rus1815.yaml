@@ -65,8 +65,8 @@ individual_details:
     dobs:
     - '1943-09-28'
     nationalities:
-    - Cyprus
     - United Kingdom
+    - Cyprus
     positions:
     - Managing Director  Meritservus HC Limited
     genders:
