@@ -1,9 +1,9 @@
 ---
 source: uk
 count: 6479
-fetched_at: '2026-12-16T16:54:42Z'
+fetched_at: '2026-12-17T12:41:09Z'
 schema: ammitto:sources:uk:v1
-pruned: 2
+pruned: 3
 files:
 - afg0001.yaml
 - afg0002.yaml
@@ -5285,7 +5285,6 @@ files:
 - rus3118.yaml
 - rus3119.yaml
 - rus3120.yaml
-- rus3121.yaml
 - rus3123.yaml
 - rus3124.yaml
 - rus3125.yaml
@@ -5969,6 +5968,7 @@ files:
 - rus3826.yaml
 - rus3827.yaml
 - rus3828.yaml
+- rus3829.yaml
 - som0001.yaml
 - som0002.yaml
 - som0003.yaml
