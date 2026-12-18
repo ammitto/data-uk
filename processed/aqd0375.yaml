@@ -1,5 +1,5 @@
 ---
-last_updated: '2026-12-11'
+last_updated: '2026-12-17'
 date_designated: '2021-12-29'
 unique_id: AQD0375
 ofsi_group_id: '14170'
@@ -9,9 +9,9 @@ names:
   - name1: Ashraf
     name6: 'al-Qizani '
     name_type: Primary Name
-  - name1: Obeida
-    name2: El Kefi
-    name6: ABU
+  - name1: Abu
+    name2: Obeida
+    name6: EL KEFI
     name_type: Primary Name Variation
   - name1: Ashraf
     name6: al-Gizani
