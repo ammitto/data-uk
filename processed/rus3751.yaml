@@ -1,5 +1,5 @@
 ---
-last_updated: '2026-10-02'
+last_updated: '2026-12-09'
 date_designated: '2026-10-02'
 unique_id: RUS3751
 names:
@@ -54,7 +54,7 @@ ship_details:
     imo_numbers:
     - IMO9344411
     current_owner_operators:
-    - Sharaf Shipping Agency LLC
+    - Sharaf Shipping Agency (Pvt) Ltd
     current_believed_flags:
     - Sri Lanka
     years_built:

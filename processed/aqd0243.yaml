@@ -1,5 +1,5 @@
 ---
-last_updated: '2021-12-18'
+last_updated: '2026-12-11'
 date_designated: '2003-11-12'
 unique_id: AQD0243
 ofsi_group_id: '7867'
@@ -47,13 +47,14 @@ other_information: 'Mother''s name: Attia Mohiuddin Taha. A deportation order wa
 uk_statement_of_reasons: "\n"
 addresses:
   addresses:
-  - address_line6: Sulaymaniya
+  - address_line6: Sulaymaniya, Governorate
     address_country: Iraq
 titles:
 - Imam
 individual_details:
   individual:
     dobs:
+    - '1974-11-01'
     - '1975-11-01'
     nationalities:
     - Iraq

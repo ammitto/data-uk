@@ -46,6 +46,12 @@ uk_statement_of_reasons: |2-
   A company run by Milad Jafari who has supplied goods, mostly metals, to UN designated Shahid Hemmat Industrial Group (SHIG) through front companies.
 addresses:
   addresses:
+  - address_line1: Number 39
+    address_line2: Alvand St.
+    address_line3: 1st Floor
+    address_line4: Argentine Square
+    address_line6: Tehran
+    address_country: Iran
   - address_line1: Bagdat Caddesi
     address_line2: Burc Sitesi
     address_line3: Number 117 A Blok D.2
@@ -55,12 +61,6 @@ addresses:
   - address_line1: Feneryolu Bagdat Cad. Burc Apt. No. 117
     address_line6: Istanbul
     address_country: Turkey
-  - address_line1: Number 39
-    address_line2: Alvand St.
-    address_line3: 1st Floor
-    address_line4: Argentine Square
-    address_line6: Tehran
-    address_country: Iran
 phone_numbers:
 - "+90 216 3640997"
 - "+90 216 3646945"

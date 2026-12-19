@@ -50,12 +50,12 @@ phone_numbers:
 email_addresses:
 - progress@vniir.ru
 websites:
-- vniir-progress.ru
 - Vniir.ru
+- vniir-progress.ru
 entity_details:
   entity:
     business_registration_numbers:
-    - 'OGRN: 1112130013270'
     - 'TIN: 2130094170'
+    - 'OGRN: 1112130013270'
     types_of_entity:
     - Closed Joint Stock Company

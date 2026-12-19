@@ -44,8 +44,8 @@ addresses:
 entity_details:
   entity:
     types_of_entity:
-    - Real Estate
     - Private
+    - Real Estate
     parent_companies:
     - Cham Holdings
     subsidiaries:
