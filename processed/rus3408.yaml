@@ -49,9 +49,9 @@ phone_numbers:
 email_addresses:
 - mail@lanta.ru
 websites:
+- www.lanta.ru
 - https://www.lanta.ru
 - https://lanta.ru
-- www.lanta.ru
 entity_details:
   entity:
     business_registration_numbers:

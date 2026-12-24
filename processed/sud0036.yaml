@@ -66,9 +66,9 @@ individual_details:
     passport_details:
       passports:
       - number: AK1586127
+      - number: B00017334
       - number: B00024943
         additional_information: Expires 27 Sep 2031
-      - number: B00017334
     national_identifier_details:
       national_identifiers:
       - number: '784199014302485'

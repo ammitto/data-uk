@@ -103,12 +103,12 @@ individual_details:
       passports:
       - number: '203037'
         additional_information: Libyan. Issued in Tripoli.
-      - number: '347834'
-        additional_information: Libyan. Issued under name Ibrahim Ali Tantoush. Expired
-          on 21 February 2014.
       - number: '434021161'
         additional_information: South African. Related to alias Abdel Ilah Sabri.
           Confiscated.
+      - number: '347834'
+        additional_information: Libyan. Issued under name Ibrahim Ali Tantoush. Expired
+          on 21 February 2014.
     national_identifier_details:
       national_identifiers:
       - number: '6910275240086'

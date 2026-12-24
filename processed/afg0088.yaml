@@ -46,9 +46,9 @@ uk_statement_of_reasons: "\n"
 individual_details:
   individual:
     dobs:
+    - '1962-10-19'
     - '1958'
     - '1963-09-18'
-    - '1962-10-19'
     nationalities:
     - Afghanistan
     positions:
