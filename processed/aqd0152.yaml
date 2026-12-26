@@ -65,8 +65,8 @@ individual_details:
     dobs:
     - dd/mm/1966
     - dd/mm/1964
-    - dd/mm/1969
     - dd/mm/1971
+    - dd/mm/1969
     nationalities:
     - Uzbekistan
     - Afghanistan

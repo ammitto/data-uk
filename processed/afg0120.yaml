@@ -78,16 +78,16 @@ titles:
 individual_details:
   individual:
     dobs:
-    - dd/mm/1957
     - dd/mm/1960
     - '1963-01-01'
+    - dd/mm/1957
     nationalities:
     - Afghanistan
     birth_details:
       locations:
-      - town_of_birth: Chaman border town
-        country_of_birth: Pakistan
       - town_of_birth: Pishin, Baluchistan Province
+        country_of_birth: Pakistan
+      - town_of_birth: Chaman border town
         country_of_birth: Pakistan
     national_identifier_details:
       national_identifiers:

@@ -64,7 +64,7 @@ individual_details:
     dobs:
     - '1964-10-03'
     nationalities:
-    - Syria
     - Russia
+    - Syria
     genders:
     - Male

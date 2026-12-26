@@ -49,7 +49,7 @@ websites:
 entity_details:
   entity:
     business_registration_numbers:
-    - 'BRN: 70951102'
     - 'CRN: 2852068'
+    - 'BRN: 70951102'
     types_of_entity:
     - Private Limited Company

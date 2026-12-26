@@ -76,6 +76,13 @@ addresses:
   - address_line1: 79/2 Tuzla
     address_line6: Istanbul
     address_country: Turkey
+  - address_line1: No. 44 K6
+    address_line2: Bahariye Cad.
+    address_line6: Istanbul
+    address_country: Turkey
+  - address_line1: Umraniye
+    address_line6: Istanbul
+    address_country: Turkey
   - address_line1: Argentine Square
     address_line2: Alvand Street, No.39
     address_line3: Yukari Dudullu
@@ -96,24 +103,17 @@ addresses:
     address_line3: Yukari Dudullu
     address_line6: Istanbul
     address_country: Turkey
-  - address_line1: No. 44 K6
-    address_line2: Bahariye Cad.
-    address_line6: Istanbul
-    address_country: Turkey
-  - address_line1: Umraniye
-    address_line6: Istanbul
-    address_country: Turkey
 phone_numbers:
 - "+90 216 3646944"
+- "+90 216 3646946"
 - "+98 21 8795103"
 - "+90 216 3646945"
 - "+98 21 8798978"
-- "+90 216 3646946"
 email_addresses:
 - sales@stepfasteners.com
+- purchase@stepfasteners.com
 - miladjafari@ekolay.net
 - info@stepfasteners.com
-- purchase@stepfasteners.com
 entity_details:
   entity:
     types_of_entity:

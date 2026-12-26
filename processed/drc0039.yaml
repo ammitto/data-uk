@@ -57,9 +57,9 @@ individual_details:
     - Male
     birth_details:
       locations:
+      - town_of_birth: Uvira
+        country_of_birth: Congo (Democratic Republic)
       - town_of_birth: Bashali, Masisi
         country_of_birth: Congo (Democratic Republic)
       - town_of_birth: Goma
-        country_of_birth: Congo (Democratic Republic)
-      - town_of_birth: Uvira
         country_of_birth: Congo (Democratic Republic)

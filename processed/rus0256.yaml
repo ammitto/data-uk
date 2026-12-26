@@ -55,5 +55,5 @@ entity_details:
     business_registration_numbers:
     - '1027700132195'
     types_of_entity:
-    - Bank
     - Financial Services Company
+    - Bank
