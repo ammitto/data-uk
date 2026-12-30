@@ -46,8 +46,8 @@ uk_statement_of_reasons: "\nThe Secretary of State considers that there are reas
 individual_details:
   individual:
     nationalities:
-    - United States
     - Croatia
+    - United States
     positions:
     - Former President of Velesstroy
     genders:

@@ -77,12 +77,12 @@ entity_details:
   entity:
     business_registration_numbers:
     - 'KPP: 165601001'
-    - 'INN: 1656003409'
     - 'OGRN: 1021603067683 '
+    - 'INN: 1656003409'
     types_of_entity:
     - Research Institute
     parent_companies:
-    - Federal Agency FOR State Property Management
     - Rostec
+    - Federal Agency FOR State Property Management
     subsidiaries:
     - NEKOMMERCHESKAYA ORGANIZATSIYA SOYUZ ROSSIISKIKH ORUZHEINIKOV IMENI M.T. KALASHNIKOVA
