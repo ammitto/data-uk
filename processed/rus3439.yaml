@@ -42,14 +42,14 @@ addresses:
     address_line6: Zhengzhou City
     address_country: China
 phone_numbers:
-- "+86 371 60973290"
 - "+86 371 60308992"
+- "+86 371 60973290"
 email_addresses:
-- timeway@aliyun.com
 - info@timewaymachine.com
+- timeway@aliyun.com
 websites:
-- https://www.timewaymachinery.com/
 - timewaymachine.com
+- https://www.timewaymachinery.com/
 entity_details:
   entity:
     business_registration_numbers:

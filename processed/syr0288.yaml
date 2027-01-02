@@ -53,8 +53,8 @@ phone_numbers:
 entity_details:
   entity:
     types_of_entity:
-    - Investment
     - Private
+    - Investment
     parent_companies:
     - Cham Holding
     subsidiaries:

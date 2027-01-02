@@ -1,5 +1,5 @@
 ---
-last_updated: '2025-04-09'
+last_updated: '2026-12-17'
 date_designated: '2020-12-31'
 unique_id: RUS0044
 ofsi_group_id: '13181'
@@ -50,7 +50,6 @@ addresses:
 individual_details:
   individual:
     dobs:
-    - '1980-05-10'
     - '1983-10-21'
     nationalities:
     - Ukraine

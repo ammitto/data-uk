@@ -1,0 +1,62 @@
+---
+last_updated: '2026-12-02'
+date_designated: '2026-12-02'
+unique_id: RUS3815
+names:
+  names:
+  - name1: 'Maksim '
+    name2: 'Vladimirovich '
+    name6: FILCHENKOV
+    name_type: Primary Name
+non_latin_names:
+  names:
+  - name_non_latin_script: 'Максим Владимирович ФИЛЬЧЕНКОВ '
+regime_name: The Russia (Sanctions) (EU Exit) Regulations 2019
+individual_entity_ship: Individual
+designation_source: UK
+sanctions_imposed: Asset freeze|Travel Ban|Trust Services Sanctions|Director Disqualification
+  Sanction
+sanctions_imposed_indicators:
+  asset_freeze: true
+  trust_services_sanctions: true
+  arms_embargo: false
+  targeted_arms_embargo: false
+  technical_assistance_related_to_aircraft: false
+  travel_ban: true
+  prohibition_of_port_entry: false
+  chartering_of_ships: false
+  crew_servicing_of_ships_and_aircraft: false
+  prevention_of_chartering_of_ships_and_aircraft: false
+  prevention_of_business_arrangements: false
+  closure_of_representative_offices: false
+  director_disqualification_sanction: true
+  deflag: false
+uk_statement_of_reasons: |2
+
+  The Secretary of State considers that there are reasonable grounds to suspect that Maksim Vladimirovich FILCHENKOV is an involved person under the Russia (Sanctions) (EU Exit) Regulations 2019 because he is, or has been, a member of THE MAIN DIRECTORATE OF THE GENERAL STAFF OF THE ARMED FORCES OF THE RUSSIAN FEDERATION (“the GRU”). Specifically, Maksim Vladimirovich FILCHENKOV is a GRU officer and has been involved in supporting the covert activities of the GRU's 20th Directorate, reportedly responsible for procuring foreign goods and technology abroad to support the production and development needs of the Russian defence sector.
+individual_details:
+  individual:
+    dobs:
+    - '1976-10-17'
+    nationalities:
+    - Russia
+    positions:
+    - GRU Officer
+    genders:
+    - Male
+    birth_details:
+      locations:
+      - town_of_birth: Smolensk
+        country_of_birth: Russia
+    passport_details:
+      passports:
+      - number: '6602553999'
+        additional_information: "(issued 05/07/2002) "
+      - number: '530534812'
+        additional_information: "(Foreign Passport) (issued 12/02/2014)"
+      - number: '4521587774'
+        additional_information: "(issued 15/11/2021)"
+      - number: '5539996602'
+    national_identifier_details:
+      national_identifiers:
+      - number: 'INN: 673007530451'

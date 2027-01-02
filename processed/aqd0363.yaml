@@ -1,5 +1,5 @@
 ---
-last_updated: '2021-12-18'
+last_updated: '2026-12-30'
 date_designated: '2020-10-08'
 unique_id: AQD0363
 ofsi_group_id: '13967'
@@ -41,6 +41,7 @@ names:
 non_latin_names:
   names:
   - name_non_latin_script: جمال حسين حسن زينيه
+  - name_non_latin_script: أبو مالك التلي
 regime_name: Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations
   2019
 individual_entity_ship: Individual
@@ -62,15 +63,15 @@ sanctions_imposed_indicators:
   director_disqualification_sanction: false
   deflag: false
 other_information: 'Leader of AL-NUSRAH FRONT FOR THE PEOPLE OF THE LEVANT (QDe.137)
-  in West Kalamoun, Syrian Arab Republic. Mother’s name is Amina Tohmeh. INTERPOL-UN
-  Security Council Special Notice web link: www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals.'
+  in West Kalamoun, Syrian Arab Republic. Mother’s name is Amina Tohmeh (أمينة طعمه).
+  INTERPOL-UN Security Council Special Notice web link: www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals.'
 uk_statement_of_reasons: "\n"
 addresses:
   addresses:
-  - address_line5: Arsal
-    address_line6: Bekaa
-    address_country: Lebanon
   - address_country: Syria
+  - address_line5: Arsal
+    address_line6: Bekaa (Former Address)
+    address_country: Lebanon
 individual_details:
   individual:
     dobs:
@@ -80,11 +81,11 @@ individual_details:
     - Syria
     birth_details:
       locations:
-      - town_of_birth: Tell Mnin
-        country_of_birth: Syria
       - town_of_birth: Benghazi
         country_of_birth: Libya
       - town_of_birth: Al Tall
+        country_of_birth: Syria
+      - town_of_birth: Tell Mnin
         country_of_birth: Syria
     passport_details:
       passports:

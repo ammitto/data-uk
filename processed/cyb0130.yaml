@@ -1,0 +1,63 @@
+---
+last_updated: '2026-12-14'
+date_designated: '2026-12-14'
+unique_id: CYB0130
+names:
+  names:
+  - name6: Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)
+    name_type: Primary Name
+  - name6: FSB CENTRE 16
+    name_type: Primary Name
+  - name6: 16th Centre of the FSB
+    name_type: Primary Name Variation
+  - name6: Berserk Bear
+    name_type: Alias
+  - name6: Dragonfly
+    name_type: Alias
+  - name6: Energetic Bear
+    name_type: Alias
+  - name6: Ghost Blizzard
+    name_type: Alias
+  - name6: Snake
+    name_type: Alias
+  - name6: Static Tundra
+    name_type: Alias
+  - name6: Turla
+    name_type: Alias
+  - name6: Unit 71330
+    name_type: Alias
+  - name6: Venomous Bear
+    name_type: Alias
+non_latin_names:
+  names:
+  - name_non_latin_script: Центр радиоэлектронной разведки на средствах связи (ЦPPCC)
+regime_name: The Cyber (Sanctions) (EU Exit) Regulations 2020
+individual_entity_ship: Entity
+designation_source: UK
+sanctions_imposed: Asset freeze|Director Disqualification Sanction
+sanctions_imposed_indicators:
+  asset_freeze: true
+  trust_services_sanctions: false
+  arms_embargo: false
+  targeted_arms_embargo: false
+  technical_assistance_related_to_aircraft: false
+  travel_ban: false
+  prohibition_of_port_entry: false
+  chartering_of_ships: false
+  crew_servicing_of_ships_and_aircraft: false
+  prevention_of_chartering_of_ships_and_aircraft: false
+  prevention_of_business_arrangements: false
+  closure_of_representative_offices: false
+  director_disqualification_sanction: true
+  deflag: false
+uk_statement_of_reasons: |2
+
+  The Secretary of State considers that there are reasonable grounds to suspect that the Centre for Radio Electronic Intelligence by Means of Communication (FSB Centre 16) is or has been involved in relevant cyber activity, by being responsible for, engaging in, providing support for, or promoting the commission, planning or preparation of relevant cyber activity.
+  Such activity that the Centre for Radio Electronic Intelligence by Means of Communication (FSB Centre 16) is or has been involved in, undermined, or was intended to undermine, the integrity, prosperity or security of the United Kingdom or a country other than the United Kingdom.
+addresses:
+  addresses:
+  - address_line1: Building 1
+    address_line2: Complex 13
+    address_line3: Pechatnikov Lane
+    address_line6: Moscow
+    address_country: Russia

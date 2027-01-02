@@ -63,7 +63,7 @@ individual_details:
         country_of_birth: Ukraine
     national_identifier_details:
       national_identifiers:
-      - number: '2968200719'
-        additional_information: '1981040705733'
       - number: '1981040705733'
         additional_information: Personal Identification Number
+      - number: '2968200719'
+        additional_information: '1981040705733'

@@ -1,5 +1,5 @@
 ---
-last_updated: '2025-12-18'
+last_updated: '2026-12-16'
 date_designated: '2025-12-18'
 unique_id: RUS3169
 ofsi_group_id: '17271'
@@ -36,9 +36,15 @@ sanctions_imposed_indicators:
   closure_of_representative_offices: false
   director_disqualification_sanction: true
   deflag: false
-uk_statement_of_reasons: |2
-
-  The Secretary of State has reasonable grounds to suspect that Andrej Anatolevich PALEVICH is an "involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because he is, or has been, involved in destabilising Ukraine or undermining or threatening the territorial integrity, sovereignty or independence of Ukraine by owning or controlling directly or indirectly (within the meaning of regulation 7), a person, other than an individual, which is making available economic  resources, goods or technology that could contribute to destabilising Ukraine or undermining or threatening the territorial integrity, sovereignty or independence of Ukraine.
+uk_statement_of_reasons: "\nThe Secretary of State has reasonable grounds to suspect
+  that Andrej Anatolevich PALEVICH is an \"involved person\" under the Russia (Sanctions)
+  (EU Exit) Regulations 2019 because he has been involved in destabilising Ukraine
+  or undermining or threatening the territorial integrity, sovereignty or independence
+  of Ukraine  by owning or controlling directly or indirectly (within the meaning
+  of regulation 7), a person, other than an individual, which has been making available
+  economic  resources, goods or technology that could contribute to destabilising
+  Ukraine or undermining or threatening the territorial integrity, sovereignty or
+  independence of Ukraine.  \n"
 individual_details:
   individual:
     positions:

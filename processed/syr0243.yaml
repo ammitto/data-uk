@@ -65,9 +65,9 @@ uk_statement_of_reasons: |2
 individual_details:
   individual:
     dobs:
+    - dd/mm/1956
     - dd/mm/1941
     - dd/mm/1951
-    - dd/mm/1956
     positions:
     - Former Head of Presidential Security
     genders:
